@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .main {
+            display: flex;
+        }
+
+        .left {
+            width: 50%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 30px;
+
+            img {
+                border-radius: 10px;
+            }
+
+        }
+
+        .right {
+
+            width: 50%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #name {
+            display: flex;
+            gap: 10px;
+            padding: 10px 20px;
+        }
+
+        #terms {
+            display: flex;
+            gap: 5px;
+            color: white;
+        }
+
+        #link {
+            display: flex;
+            gap: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+            .google {
+                border: 2px solid rgb(227, 226, 226);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 5px;
+                width: 150px;
+                padding: 8px 10px;
+
+                i {
+                    color: white;
+                }
+
+                a {
+                    .btn {
+                        border: none;
+                        background: none;
+
+                    }
+                }
+            }
+
+            .google:hover {
+                background-color: rgb(185, 139, 227);
+                border: 2px solid rgb(185, 139, 227);
+
+                i {
+                    color: black;
+                }
+
+                a {
+                    .btn {
+                        color: black;
+                    }
+                }
+
+            }
+
+            .apple {
+                border: 2px solid rgb(222, 219, 219);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 5px;
+                width: 150px;
+                padding: 8px 10px;
+
+                i {
+                    color: white;
+                }
+
+                a {
+                    .btn {
+                        border: none;
+                        background: none;
+
+                    }
+                }
+            }
+
+            .apple:hover {
+                background-color: rgb(185, 139, 227);
+               
+                border: 2px solid rgb(185, 139, 227);
+                  i {
+                    color: black;
+                }
+
+                a {
+                    .btn {
+                        color: black;
+                    }
+                }
+
+
+            }
+        }
+
+        #log {
+            text-decoration: none;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        #first {
+            background: none;
+            border: 2px solid rgb(222, 220, 220);
+            border-radius: 5px;
+            width: 150px;
+            color: azure;
+            padding: 10px 20px;
+        }
+
+        #last {
+            background: none;
+            border: 2px solid rgb(231, 231, 231);
+            border-radius: 5px;
+            width: 150px;
+            padding: 10px 20px;
+        }
+
+        #em {
+            background: none;
+            border: 2px solid rgb(236, 235, 235);
+            width: 350px;
+            border-radius: 5px;
+            padding: 10px 20px;
+        }
+
+        #pass {
+            background: none;
+            border: 2px solid rgb(251, 250, 250);
+            width: 350px;
+            border-radius: 5px;
+            padding: 10px 20px;
+        }
+
+        #create {
+            background: none;
+            border: 2px solid rgb(171, 94, 193);
+            width: 385px;
+            border-radius: 5px;
+            background-color: rgb(177, 103, 247);
+            padding: 10px 20px;
+        }
+
+        #create:hover {
+            background-color: rgb(185, 139, 227);
+            border: 2px solid rgb(185, 139, 227);
+            color: black;
+        }
+
+        input {
+            padding: 5px;
+            color: azure;
+        }
+
+        h1 {
+            color: azure;
+            font-family:"Bebas Neue", sans-serif;
+        }
+
+        p {
+            color: azure;
+        }
+
+        a {
+            color: rgb(222, 145, 239);
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <div class="main">
+            <div class="left">
+                <img width="65%" height="95%"
+                    src="https://i.pinimg.com/736x/42/cf/35/42cf350a31d98801719e68a69d54ffd9.jpg" alt=".">
+            </div>
+            <div class="right">
+                <h1>Create an account</h1><br>
+                <p>Already have an account? <a id="log" href="https://prepcode.in/sign-up">Log in</a>
+                </p><br>
+                <div id="name"><input id="first" type="text" placeholder="First Name">
+                    <input id="last" type="text" placeholder="Last Name">
+                </div><br>
+                <input id="em" type="text" placeholder="Email"><br>
+                <input id="pass" type="password" placeholder="Enter your password"><br>
+                <div id="terms"><input type="checkbox">
+                    <label for="term">I agree to the <u>Terms&Conditions</u></label>
+                </div>
+                <br>
+                <input id="create" type="button" value="Create account">
+                <br>
+                <p>Or register with</p><br>
+                <div id="link">
+                    <div class="google">
+                        <i class="ri-google-fill"></i>
+                        <a
+                            href="https://accounts.google.com/v3/signin/accountchooser?as=WC-4nILP-SAHvjlKgdFlHk1Evifa5hA9NbOIFd-lTIo&client_id=32073492121-s6ur8ti01mh34gq2bpbufb8ujdfrpn4v.apps.googleusercontent.com&display=popup&gis_params=ChRodHRwczovL2RyaWJiYmxlLmNvbRINZ2lzX3RyYW5zZm9ybRgHKitXQy00bklMUC1TQUh2amxLZ2RGbEhrMUV2aWZhNWhBOU5iT0lGZC1sVElvMkczMjA3MzQ5MjEyMS1zNnVyOHRpMDFtaDM0Z3EyYnBidWZiOHVqZGZycG40di5hcHBzLmdvb2dsZXVzZXJjb250ZW50LmNvbTgBQkBiZTkzMjdhZjMzYTc2OGU4NDAwOTEzYjdhZmQyZTlhMzRlNmJiYThmMThiOTQ4MDI4YTM3ODhhYzViMWQxM2Q5Ug5nb29nbGVfc2lnbl9pbg&gsiwebsdk=gis_attributes&origin=https%3A%2F%2Fdribbble.com&prompt=select_account&redirect_uri=gis_transform&response_mode=form_post&response_type=id_token&scope=openid+email+profile&state=google_sign_in&dsh=WC-4nILP-SAHvjlKgdFlHk1Evifa5hA9NbOIFd-lTIo&o2v=1&service=lso&flowName=GeneralOAuthFlow&opparams=%253Fgis_params%253DChRodHRwczovL2RyaWJiYmxlLmNvbRINZ2lzX3RyYW5zZm9ybRgHKitXQy00bklMUC1TQUh2amxLZ2RGbEhrMUV2aWZhNWhBOU5iT0lGZC1sVElvMkczMjA3MzQ5MjEyMS1zNnVyOHRpMDFtaDM0Z3EyYnBidWZiOHVqZGZycG40di5hcHBzLmdvb2dsZXVzZXJjb250ZW50LmNvbTgBQkBiZTkzMjdhZjMzYTc2OGU4NDAwOTEzYjdhZmQyZTlhMzRlNmJiYThmMThiOTQ4MDI4YTM3ODhhYzViMWQxM2Q5Ug5nb29nbGVfc2lnbl9pbg%2526response_mode%253Dform_post&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAOzg3p5c3oGBwnCwvm9KrJQCPEClbfsNdowoQgKOHLqCoLSsGW_x8RRfxVs_u568iU8-Jqn_LNl1d5QSJFTGX8s_J4VTn7swQbQGJGmS8nYQ1PYaEYDxsnc2kisKlwJ0xkOf9EzZ6kGT5D6ycPUh73hf5BNNWuzrv5ghx56mGsYM1jHs9cGVmzXt0BfqvNo2NpAynReLvN5S0YMrc34D_BYkIHssaso9Itbuzjre5JqTY60vluXES0iekRRLpJ8JW0iVSJK0QbPMaZjjhezQeodcFMDqXZ8nvl-JnGif2aIyPEdzcfkLt84hKfqXyB4EsQj-RZXQATEg0jJUAiWwxgjLApNU7T7S6L422Z1ucFYgTphV_vnja4ZWVPyD2UGJqq01Qku1AULCGWxqwfSMY4Bb3LoELIMYsIYl2SdRZggZie-3pszW-20sCwTHWNhXxi4gwlHOUQXnKvF0YP4bStzhw8SNx94FEYW0uc-R1VLEH2jkxM%26flowName%3DGeneralOAuthFlow%26as%3DWC-4nILP-SAHvjlKgdFlHk1Evifa5hA9NbOIFd-lTIo%26client_id%3D32073492121-s6ur8ti01mh34gq2bpbufb8ujdfrpn4v.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fdribbble.com"><input
+                                class="btn" type="button" value="Google"></a>
+                    </div>
+                    <div class="apple">
+                        <i class="ri-apple-fill"></i>
+                        <a href="https://www.icloud.com/"><input class="btn" type="button" value="Apple"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+
+</html>
